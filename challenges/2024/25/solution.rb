@@ -25,7 +25,7 @@ module Year2024
     end
 
     def part_2
-      nil
+      "delivered"
     end
 
   end

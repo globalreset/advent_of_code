@@ -44,7 +44,6 @@ module Year2024
       # data.each { |line|
       #   g.add_edge(*line.split("-"))
       # }
-
       # NetworkX.find_cliques(g).max_by(&:size).sort.join(",")
 
     end
