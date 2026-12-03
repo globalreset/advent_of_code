@@ -3,7 +3,7 @@ module Year2026
   class Day02 < Solution
     def part_1
       src = "r"
-      data.chars.sum { |c| d = distCalc(src, c); src = c; d }
+      data.chars.sum { |c| c,src = src,c; distCalc(c, src) }
     end
 
     def part_2
