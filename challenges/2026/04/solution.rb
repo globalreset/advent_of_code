@@ -18,8 +18,7 @@ module Year2026
           patternHash = {}
           colorIdx.all? { |c,idx|
             idx.all? { |i| 
-              patternHash[i % patternLen] ||= c
-              patternHash[i % patternLen] == c 
+              (patternHash[i % patternLen] ||= c) == c
             }
           }
         }
