@@ -13,6 +13,10 @@ class Solution
     @input = input
   end
 
+  # Puzzle input, one entry per line (or the single line itself for one-line input).
+  # Override process_input/process_dataset in a solution to change the shape;
+  # add a matching @return tag there to keep editor completion accurate.
+  # @return [Array<String>, String]
   def data
     @data ||= begin
                 processed = @input.lines(chomp: true).map do |line|
